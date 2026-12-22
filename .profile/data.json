@@ -1,6 +1,6 @@
 {
- "key": "8675d7a5",
- "stars": 27,
+ "key": "574efbd7",
+ "stars": 28,
  "contributions": 152,
  "repos": 6,
  "followers": 0,
@@ -147,21 +147,21 @@
    "topics": []
   },
   {
+   "name": "sql2b2t",
+   "url": "https://github.com/sql2b2t/sql2b2t",
+   "text": "Профиль на Material 3 Expressive",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
    "name": "collective-loader",
    "url": "https://github.com/sql2b2t/collective-loader",
    "text": "Collective Client loader",
    "fork": false,
    "stars": 0,
    "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "sql2b2t",
-   "url": "https://github.com/sql2b2t/sql2b2t",
-   "text": "Профиль на Material 3 Expressive",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
