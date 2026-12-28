@@ -1,5 +1,5 @@
 {
- "key": "d25dfda",
+ "key": "1246e55b",
  "stars": 27,
  "contributions": 152,
  "repos": 6,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
